@@ -1,180 +1,52 @@
 [
   {
-    "id": 101,
-    "address": "123 Main St, New York, NY 10001",
-    "city": "New York",
-    "state": "NY",
-    "zip": 10001,
-    "latitude": 40.7506,
-    "longitude": -73.9972,
-    "price": 950000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "area": 1600,
-    "year_built": 1995,
-    "property_type": "Condo",
-    "description": "Beautiful 3-bedroom condo in the heart of NYC.",
-    "images": [
-      "https://images.unsplash.com/photo-1570129477492-45c003edd2be",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2"
-    ],
-    "listing_status": "For Sale",
-    "agent": {
-      "name": "Emily Johnson",
-      "phone": "(212) 555-1234",
-      "agency": "City Realty"
-    }
-  },
-  {
     "id": 102,
     "address": "51 Elmira St, Hicksville, NY 11801",
-    "city": "New York",
+    "city": "Hicksville",
     "state": "NY",
-    "zip": 10001,
+    "zip": 11801,
     "latitude": 40.7645,
     "longitude": -73.5196,
-    "price": 950000,
+    "price": 1280000,
     "bedrooms": 6,
-    "bathrooms": 4,
-    "area": 1600,
-    "year_built": 2010,
+    "bathrooms": 3.5,
+    "area": 3710,
+    "year_built": 2024,
     "property_type": "Single Family",
-    "description": "Beautiful 3-bedroom condo in the heart of NYC.",
+    "description": "Single-family home with six bedrooms, three full baths, one half bath, a two-car garage, and a first-floor bedroom with an en suite bath. Sold on January 9, 2025.",
     "images": [
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2"
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
     ],
-    "listing_status": "For Sale",
+    "listing_status": "Sold",
     "agent": {
-      "name": "Emily Johnson",
-      "phone": "(212) 555-1234",
-      "agency": "City Realty"
+      "name": null,
+      "phone": null,
+      "agency": null
     }
   },
   {
     "id": 103,
-    "address": "30 Tinder Lane, Long Island, NY 11801",
-    "city": "New York",
+    "address": "30 Tinder Ln, Levittown, NY 11756",
+    "city": "Levittown",
     "state": "NY",
-    "zip": 10001,
+    "zip": 11756,
     "latitude": 40.725933,
-    "longitude": -73.514290,
-    "price": 950000,
+    "longitude": -73.51429,
+    "price": 622500,
     "bedrooms": 4,
     "bathrooms": 2,
-    "area": 1600,
-    "year_built": 1995,
+    "area": null,
+    "year_built": 1948,
     "property_type": "Single Family",
-    "description": "Beautiful 3-bedroom condo in the heart of NYC.",
-    "images": [
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2"
-    ],
-    "listing_status": "For Sale",
-    "agent": {
-      "name": "Emily Johnson",
-      "phone": "(212) 555-1234",
-      "agency": "City Realty"
-    }
-  },
-  {
-    "id": 104,
-    "address": "456 Lake Shore Dr, Chicago, IL 60611",
-    "city": "Chicago",
-    "state": "IL",
-    "zip": 60611,
-    "latitude": 41.8925,
-    "longitude": -87.6131,
-    "price": 875000,
-    "bedrooms": 2,
-    "bathrooms": 2,
-    "area": 1400,
-    "year_built": 2002,
-    "property_type": "Apartment",
-    "description": "Lakefront apartment with stunning views.",
-    "images": [
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2"
-    ],
-    "listing_status": "For Sale",
-    "agent": {
-      "name": "Jason Lee",
-      "phone": "(312) 555-7890",
-      "agency": "Windy City Realty"
-    }
-  },
-  {
-    "id": 105,
-    "address": "789 Ocean Blvd, Santa Monica, CA 90401",
-    "city": "Santa Monica",
-    "state": "CA",
-    "zip": 90401,
-    "latitude": 34.0195,
-    "longitude": -118.4912,
-    "price": 1200000,
-    "bedrooms": 4,
-    "bathrooms": 3,
-    "area": 2100,
-    "year_built": 1988,
-    "property_type": "Single Family",
-    "description": "Beachfront single-family home in Santa Monica.",
-    "images": [
-      "https://images.unsplash.com/photo-1615874959474-d609969a0f99"
-    ],
-    "listing_status": "For Sale",
-    "agent": {
-      "name": "Sophie Adams",
-      "phone": "(310) 555-9999",
-      "agency": "Coastal Homes"
-    }
-  },
-  {
-    "id": 106,
-    "address": "101 Peachtree St NE, Atlanta, GA 30303",
-    "city": "Atlanta",
-    "state": "GA",
-    "zip": 30303,
-    "latitude": 33.7550,
-    "longitude": -84.3900,
-    "price": 640000,
-    "bedrooms": 3,
-    "bathrooms": 2,
-    "area": 1800,
-    "year_built": 1990,
-    "property_type": "Townhouse",
-    "description": "Modern townhouse near downtown Atlanta.",
-    "images": [
-      "https://images.unsplash.com/photo-1592609931281-107ac8c6e8c5"
-    ],
-    "listing_status": "For Sale",
-    "agent": {
-      "name": "Carlos Martinez",
-      "phone": "(404) 555-4321",
-      "agency": "Southern Living"
-    }
-  },
-  {
-    "id": 107,
-    "address": "303 Congress Ave, Austin, TX 78701",
-    "city": "Austin",
-    "state": "TX",
-    "zip": 78701,
-    "latitude": 30.2655,
-    "longitude": -97.7426,
-    "price": 710000,
-    "bedrooms": 2,
-    "bathrooms": 2,
-    "area": 1550,
-    "year_built": 2005,
-    "property_type": "Loft",
-    "description": "Trendy loft in downtown Austin.",
+    "description": "Expanded ranch with four bedrooms, two full baths, an eat-in kitchen, a formal dining room, and a circular driveway. Sold on August 19, 2022.",
     "images": [
       "https://images.unsplash.com/photo-1570129477492-45c003edd2be"
     ],
-    "listing_status": "For Sale",
+    "listing_status": "Sold",
     "agent": {
-      "name": "Avery Cooper",
-      "phone": "(512) 555-5678",
-      "agency": "Austin Roots"
+      "name": null,
+      "phone": null,
+      "agency": null
     }
   }
 ]
